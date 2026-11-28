@@ -1,0 +1,17 @@
+server:
+  port: ${PORT:8080}
+agent:
+  github:
+    api-url: ${GITHUB_API_URL:https://api.github.com}
+    app-id: ${GITHUB_APP_ID:}
+    private-key-path: ${GITHUB_PRIVATE_KEY_PATH:}
+    webhook-secret: ${GITHUB_WEBHOOK_SECRET:}
+    token: ${GITHUB_TOKEN:}
+  ollama:
+    base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+    model: ${OLLAMA_MODEL:deepseek-coder:6.7b}
+  review:
+    max-files: ${MAX_FILES:30}
+    max-patch-chars: ${MAX_PATCH_CHARS:60000}
+    confidence-threshold: ${CONFIDENCE_THRESHOLD:0.70}
+    enabled: ${REVIEW_ENABLED:true}
